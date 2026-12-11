@@ -10,7 +10,7 @@ NOTES = (
     ("MAT495/Notes/main.pdf", "random-matrix-products.pdf"),
     ("MAT436/Homework/Paper1.pdf", "pontryagin-duality.pdf"),
     ("research/paper reading/PSW.pdf", "psw.pdf"),
-    ("MAT495/On research /notes.pdf", "limit-sets-and-flag-varieties.pdf"),
+    ("research/Benoist reading notes/notes.pdf", "limit-sets-and-flag-varieties.pdf"),
     ("MAT464/notes.pdf", "mat464.pdf"),
 )
 

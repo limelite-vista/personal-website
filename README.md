@@ -37,11 +37,10 @@ commit, push or run in the background.
 | `MAT495/Notes/main.pdf` | `random-matrix-products.pdf` |
 | `MAT436/Homework/Paper1.pdf` | `pontryagin-duality.pdf` |
 | `research/paper reading/PSW.pdf` | `psw.pdf` |
-| `MAT495/On research /notes.pdf` | `limit-sets-and-flag-varieties.pdf` |
+| `research/Benoist reading notes/notes.pdf` | `limit-sets-and-flag-varieties.pdf` |
 | `MAT464/notes.pdf` | `mat464.pdf` |
 
-The existing folder name `On research ` has a trailing space; the script preserves
-it. If you move `Latex_docs`, pass its new location:
+If you move `Latex_docs`, pass its new location:
 
 ```sh
 python3 scripts/sync_notes.py --source-root "/path/to/Latex_docs"
